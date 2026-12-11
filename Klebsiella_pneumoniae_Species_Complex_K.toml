@@ -15,7 +15,7 @@ branch = "main"
 contact = { "Wyres lab, wyreslab.com" = "kaptive.typing@gmail.com" }
 
 [phenotype_logic]
-"Capsule null" = { loci = ["KL*"], inactive_genes = ['wza','wzb','wzc','wzx','wzy', 'wcaJ*', 'wbaP*'], priority = 100 }
+"Capsule null" = { loci = ["KL*"], inactive_genes = ['wza', 'wzb', 'wzc', 'wzx*', 'wzy*', 'wcaJ*', 'wbaP*'], priority = 100 }
 "K37" = { loci = ["KL22"], inactive_genes = ["atr12"] }
 
 [antigenic_units]
