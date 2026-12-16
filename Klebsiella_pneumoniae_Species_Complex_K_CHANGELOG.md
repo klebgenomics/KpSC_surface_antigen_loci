@@ -1,5 +1,9 @@
 # Changelog: Klebsiella_pneumoniae_Species_Complex_K
 
+## [v3.3.1] - 2026-12-16
+* patch: fix wzx*/wzy* Capsule null wildcards and refresh Stage-3 test.tsv (873e4a1)
+* chore: auto-bump and update changelogs [skip ci] (b34e0e6)
+
 ## [v3.3.0] - 2026-10-20
 * minor: add KpSC K loci KL187-KL210 (6630832)
 * fix: update contact and citations DOIs, fix typo in docs (cf28237)
